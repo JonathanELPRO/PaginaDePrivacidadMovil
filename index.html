@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - noniCobo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #F4F4F4;
+            color: #424242;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background-color: #B00020;
+            height: 180px;
+            border-radius: 0 0 80px 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+        
+        .header-icon {
+            width: 140px;
+            height: 140px;
+            background-color: white;
+            border-radius: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        
+        .content {
+            padding: 0 32px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-weight: 700;
+            font-size: 22px;
+            color: #000000;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        
+        .update-date {
+            background-color: #FFFFFF;
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+        }
+        
+        .update-date strong {
+            color: #B00020;
+        }
+        
+        .section {
+            background-color: #FFFFFF;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+        }
+        
+        .section h2 {
+            color: #B00020;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .section h3 {
+            color: #000000;
+            font-size: 16px;
+            font-weight: 600;
+            margin: 16px 0 8px 0;
+        }
+        
+        .section p {
+            color: #424242;
+            font-size: 15px;
+            text-align: justify;
+            margin-bottom: 12px;
+        }
+        
+        .section ul {
+            margin: 8px 0 12px 20px;
+            color: #424242;
+        }
+        
+        .section li {
+            margin-bottom: 8px;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        
+        .section ol {
+            margin: 8px 0 12px 20px;
+            color: #424242;
+        }
+        
+        .section ol li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+        
+        .highlight-box {
+            background-color: #FFE5E5;
+            border-left: 4px solid #B00020;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 8px;
+        }
+        
+        .highlight-box p {
+            margin-bottom: 8px;
+        }
+        
+        .contact-box {
+            background-color: #B00020;
+            color: white;
+            padding: 24px;
+            border-radius: 25px;
+            margin: 24px 0;
+            text-align: center;
+        }
+        
+        .contact-box h3 {
+            color: white;
+            margin-bottom: 12px;
+        }
+        
+        .contact-box p {
+            color: white;
+            text-align: center;
+        }
+        
+        .contact-box a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid white;
+        }
+        
+        .back-button {
+            background-color: #B00020;
+            color: white;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            max-width: 400px;
+            margin: 24px auto;
+            display: block;
+            box-shadow: 0 4px 8px rgba(176, 0, 32, 0.3);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .back-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(176, 0, 32, 0.4);
+        }
+        
+        .back-button:active {
+            transform: translateY(0);
+        }
+        
+        .footer {
+            background-color: #FFFFFF;
+            padding: 24px;
+            text-align: center;
+            margin-top: 24px;
+            border-radius: 12px 12px 0 0;
+            box-shadow: 0 -2px 4px rgba(0,0,0,0.08);
+        }
+        
+        .footer p {
+            color: #424242;
+            font-size: 14px;
+        }
+        
+        strong {
+            font-weight: 600;
+            color: #000000;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                padding: 0 24px;
+            }
+            
+            .header {
+                height: 160px;
+                border-radius: 0 0 60px 60px;
+            }
+            
+            .header-icon {
+                width: 120px;
+                height: 120px;
+                font-size: 50px;
+            }
+            
+            h1 {
+                font-size: 20px;
+            }
+            
+            .section h2 {
+                font-size: 17px;
+            }
+            
+            .section p, .section li {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">
+                🔒
+            </div>
+        </div>
+        
+        <div class="content">
+            <h1>Política de Privacidad</h1>
+            
+            <div class="update-date">
+                <strong>📅 Última actualización:</strong> 09 de noviembre de 2025
+            </div>
+            
+            <div class="section">
+                <h2>1. Identidad del Desarrollador</h2>
+                <p><strong>Nombre:</strong> TelosJoin</p>
+                <p><strong>Correo de contacto:</strong> telosjoin@gmail.com</p>
+                <p><strong>País/Región:</strong> Bolivia</p>
+            </div>
+            
+            <div class="section">
+                <h2>2. Introducción</h2>
+                <p>En TelosJoin, respetamos profundamente tu privacidad y nos comprometemos a proteger tus datos personales. Esta Política de Privacidad explica qué información recopilamos, cómo la utilizamos, con quién la compartimos y cuáles son tus derechos.</p>
+                <p>Al utilizar nuestra aplicación, aceptas las prácticas descritas en esta política.</p>
+            </div>
+            
+            <div class="section">
+                <h2>3. Datos que Recopilamos</h2>
+                <p>Nuestra aplicación puede recopilar los siguientes tipos de información:</p>
+                
+                <h3>📝 Datos Personales</h3>
+                <ul>
+                    <li><strong>Información de cuenta:</strong> Nombre, correo electrónico, número de teléfono</li>
+                </ul>
+                
+                <h3>🔢 Identificadores Técnicos</h3>
+                <ul>
+                    <li><strong>ID de usuario:</strong> Identificador único asignado a tu cuenta</li>
+                    <li><strong>Tokens de sesión:</strong> Para mantener tu sesión activa y segura</li>
+                </ul>
+                
+                <h3>📊 Datos de Uso</h3>
+                <ul>
+                    <li><strong>Actividad en la app:</strong> Pantallas visitadas</li>
+                    <li><strong>Interacciones:</strong> Acciones realizadas dentro de la aplicación</li>
+                </ul>
+                
+                <h3>📍 Datos de Ubicación</h3>
+                <ul>
+                    <li> Ubicación precisa o aproximada para brindar una mayor facilidad en la publicidad de moteles y residenciales</li>
+                </ul>
+                
+                <h3>📁 Archivos y Multimedia</h3>
+                <ul>
+                    <li>Fotos relacionadas con tu establecimiento, licensias de funcionamiento y tu QR</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>4. Cómo Recopilamos los Datos</h2>
+                <ul>
+                    <li><strong>Formularios dentro de la app:</strong> Cuando te registras o inicias sesion</li>
+                    <li><strong>Interacción directa:</strong> Cuando usas las funciones de la aplicación</li>
+                    <li><strong>APIs y servicios:</strong> A través de nuestra infraestructura backend como firebase y supabase</li>
+                    <li><strong>Tecnologías de seguimiento:</strong> Sentry</li>
+                    <li><strong>Permisos del dispositivo:</strong> Almacenamiento, ubicación (solo con tu autorización)</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>5. Para Qué Usamos Tus Datos</h2>
+                <p>Utilizamos la información recopilada para los siguientes propósitos:</p>
+                <ul>
+                    <li>✅ <strong>Crear y gestionar tu cuenta:</strong> Autenticación y personalización</li>
+                    <li>✅ <strong>Proporcionar funcionalidades:</strong> Permitir el uso completo de la aplicación</li>
+                    <li>✅ <strong>Mejorar la experiencia:</strong> Optimizar el rendimiento y usabilidad</li>
+                    <li>✅ <strong>Seguridad y prevención:</strong> Detectar fraudes y proteger tu cuenta</li>
+                    <li>✅ <strong>Comunicaciones:</strong> Enviar notificaciones importantes y actualizaciones</li>
+                    <li>✅ <strong>Soporte técnico:</strong> Resolver problemas y responder consultas</li>
+                    <li>✅ <strong>Cumplimiento legal:</strong> Cuando sea requerido por ley</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>6. Con Quién Compartimos Tus Datos</h2>
+                <p>Podemos compartir tu información con los siguientes terceros:</p>
+                
+                <h3>☁️ Proveedores de Servicios</h3>
+                <ul>
+                    <li><strong>[Supabase/Firebase/otro]:</strong> Autenticación, base de datos y análisis</li>
+                    <li><strong>[Servicio de almacenamiento]:</strong> Almacenamiento de archivos y multimedia</li>
+                    <li><strong>[Servicio de notificaciones]:</strong> Firebase</li>
+                </ul>
+                
+                <p><strong>Importante:</strong> Todos nuestros proveedores están obligados contractualmente a proteger tu información y solo pueden usarla para los servicios que nos prestan.</p>
+                
+
+            </div>
+            
+            <div class="section">
+                <h2>7. Cómo Protegemos Tu Información</h2>
+                <p>Implementamos medidas de seguridad técnicas y organizativas para proteger tus datos:</p>
+                <ul>
+                    <li>🔐 <strong>Acceso restringido:</strong> Solo personal autorizado puede acceder a los datos</li>
+                    <li>🔐 <strong>Monitoreo continuo:</strong> Vigilancia de actividades sospechosas</li>
+                    <li>🔐 <strong>Actualizaciones regulares:</strong> Mantenemos el software actualizado con parches de seguridad</li>
+                </ul>
+                <p>Sin embargo, ningún sistema es 100% seguro. Te recomendamos usar contraseñas fuertes y no compartir tu información de acceso.</p>
+            </div>
+            
+            <div class="section">
+                <h2>8. Tus Derechos como Usuario</h2>
+                <p>Como usuario de noniCobo, tienes los siguientes derechos sobre tus datos:</p>
+                
+                <ul>
+                    <li>📋 <strong>Derecho de acceso:</strong> Solicitar una copia de todos los datos que tenemos sobre ti</li>
+                    <li>✏️ <strong>Derecho de rectificación:</strong> Corregir datos incorrectos o desactualizados</li>
+                    <li>🗑️ <strong>Derecho de eliminación:</strong> Solicitar la eliminación de tu cuenta y datos asociados</li>
+                    <li>⛔ <strong>Derecho de oposición:</strong> Oponerte al procesamiento de ciertos datos</li>
+                    <li>📦 <strong>Derecho de portabilidad:</strong> Recibir tus datos en formato exportable</li>
+                    <li>🔕 <strong>Revocar permisos:</strong> Retirar el consentimiento para ciertos usos de datos</li>
+                </ul>
+                
+                <p>Para ejercer cualquiera de estos derechos, contáctanos en: <strong>telosjoin@gmail.com</strong></p>
+            </div>
+            
+            <div class="section">
+                <h2>9. Cómo Eliminar Tu Cuenta</h2>
+                <p>Puedes eliminar tu cuenta en cualquier momento siguiendo estos pasos:</p>
+                
+                <h3>🔧 Desde la Aplicación</h3>
+                <ol>
+                    <li>Ve a <strong>Configuración</strong></li>
+                    <li>Selecciona <strong>Cuenta</strong> o <strong>Privacidad</strong></li>
+                    <li>Toca <strong>Eliminar cuenta</strong></li>
+                    <li>Confirma la eliminación</li>
+                </ol>
+                
+                
+                <div class="highlight-box">
+                    <p><strong>🗂️ Datos que se eliminan:</strong></p>
+                    <ul>
+                        <li>Toda tu información personal</li>
+                        <li>Historial de actividad</li>
+                        <li>Archivos y contenido subido</li>
+                    </ul>
+                    <p><strong>📌 Datos que conservamos:</strong> Podemos retener ciertos datos por obligaciones legales o para prevención de fraudes (datos anonimizados).</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>10. Privacidad de Menores</h2>
+                <p>Nuestra aplicación esta dirigida a menores de 18 años.</p>
+                <p> No recopilamos intencionalmente información de menores de 18 años. Si descubrimos que hemos recopilado datos de un menor, los eliminaremos inmediatamente.</p>
+            </div>
+            
+    
+        
+            
+            <div class="section">
+                <h2>13. Cambios en Esta Política</h2>
+                <p>Podemos actualizar esta Política de Privacidad periódicamente para reflejar cambios en nuestras prácticas o por razones legales.</p>
+                <p><strong>Te notificaremos sobre cambios importantes mediante:</strong></p>
+                <ul>
+                    <li>📧 Notificación por correo electrónico</li>
+                    <li>🔔 Notificación push en la aplicación</li>
+                    <li>📢 Aviso destacado en la app</li>
+                </ul>
+                <p>Te recomendamos revisar esta política regularmente. La fecha de última actualización aparece al inicio del documento.</p>
+            </div>
+            
+            
+            <div class="contact-box">
+                <h3>📬 ¿Preguntas o Inquietudes?</h3>
+                <p>Si tienes alguna pregunta sobre esta Política de Privacidad o sobre cómo manejamos tus datos, no dudes en contactarnos:</p>
+                <p style="margin-top: 20px;">
+                    <strong>✉️ Email:</strong> <a href="mailto:[TU_EMAIL@ejemplo.com]">telosjoin@gmail.com</a>
+                </p>
+                <p style="margin-top: 15px; font-size: 14px; opacity: 0.9;">
+                    Responderemos a tu solicitud en un plazo máximo de 30 días.
+                </p>
+            </div>
+            
+        </div>
+        
+        <div class="footer">
+            <p>© 2025 noniCobo. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; opacity: 0.7; font-size: 13px;">Esta Política de Privacidad es efectiva desde el 9 de noviembre del 2025</p>
+        </div>
+    </div>
+</body>
+</html>
